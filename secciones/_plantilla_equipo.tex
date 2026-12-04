@@ -1,0 +1,66 @@
+% Plantilla base de referencia para una sección de coevaluación (GA-EXP-02)
+% Reglas clave:
+% - Nivel 4 solo si se cumple TODO; ante duda entre dos niveles, asignar el inferior.
+% - Evidencia observable: núm. diapositiva, minuto, concepto explicado/omitido,
+%   error técnico, salida de demo, pregunta y respuesta (NO opiniones subjetivas).
+% - P6: Un informe con 3 o más dimensiones sin evidencia = CERO.
+
+\section{Equipo [Nombre del equipo] -- [T\# Nombre del tema]}
+
+\subsection*{1. Identificación}
+\noindent\begin{tabularx}{\textwidth}{@{}l Y l Y@{}}
+    \toprule
+    \textbf{Equipo evaluado:} & [Nombre / Integrantes] & \textbf{Tema:} & [T\# -- Nombre del tema] \\
+    \textbf{Fecha:} & [YYYY-MM-DD] & \textbf{Horario:} & [HH:MM] a [HH:MM] ([duración] min) \\
+    \textbf{Hoja de campo:} & \multicolumn{3}{l}{\texttt{hojas\_campo/hoja\_t\#.jpg}} \\
+    \bottomrule
+\end{tabularx}
+
+\vspace{0.4cm}
+
+\subsection*{2. Evaluación por dimensiones y evidencia observable}
+\renewcommand{\arraystretch}{1.35}
+\noindent\begin{tabularx}{\textwidth}{@{}p{4.0cm} c Y@{}}
+    \toprule
+    \textbf{Dimensión (Peso)} & \textbf{Nivel (0--4)} & \textbf{Evidencia observable (diapositiva, min, hechos)} \\
+    \midrule
+    % D1: cubre conceptos clave, demostración en vivo, comparación y recomendación.
+    \textbf{D1.} Cumplimiento de la guía (10) & [0--4] & [Diapositivas/min: qué bloques cubrió u omitió.] \\
+    \midrule
+    % D2: nivel 4 = al menos 5 conceptos clave sin errores y en concordancia con fuente oficial.
+    % Errores graves que bajan D2: WebSocket sobre UDP, JMS como protocolo, gRPC con JSON,
+    % TCP que conserva límites de mensaje, concurrencia = paralelismo, GET para modificar datos.
+    \textbf{D2.} Fundamentación conceptual (20) & [0--4] & [Conceptos explicados/omitidos, min, referencia oficial, errores técnicos si hubo.] \\
+    \midrule
+    % D3: nivel 4 = demo en vivo en procesos distintos con caso de fallo + comparación
+    % de al menos 2 alternativas con al menos 3 criterios medibles.
+    \textbf{D3.} Desarrollo técnico (15) & [0--4] & [Salida observada de la demo en procesos distintos, caso de fallo, alternativas y criterios medibles.] \\
+    \midrule
+    % D4: nivel 4 = dice cuándo usar y cuándo no, al menos 2 razones ligadas a caso concreto,
+    % y reconoce limitaciones.
+    \textbf{D4.} Análisis y recomendación (20) & [0--4] & [Diapositiva/min: criterios cuándo usar / cuándo no, caso concreto, limitaciones.] \\
+    \midrule
+    % D5: no lee, tiempo T +- 2 min, responde con precisión una pregunta técnica,
+    % diapositivas legibles y todos los integrantes exponen.
+    \textbf{D5.} Comunicación (25) & [0--4] & [Duración vs. T, lectura/fluidez, legibilidad, participación, pregunta técnica y respuesta.] \\
+    \midrule
+    % D6: cada dato o figura con fuente visible, fuentes primarias o indexadas, formato IEEE.
+    \textbf{D6.} Fuentes (10) & [0--4] & [Diapositivas con/sin cita visible, tipo de fuentes, formato IEEE.] \\
+    \bottomrule
+\end{tabularx}
+
+\vspace{0.4cm}
+
+\subsection*{3. Cálculo de la nota sugerida}
+\[
+    \text{Nota sugerida} = \frac{10\cdot D_1 + 20\cdot D_2 + 15\cdot D_3 + 20\cdot D_4 + 25\cdot D_5 + 10\cdot D_6}{4} \times 0.1
+\]
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Cuenta:} $\dfrac{10([D_1]) + 20([D_2]) + 15([D_3]) + 20([D_4]) + 25([D_5]) + 10([D_6])}{4} \times 0.1 = \dfrac{[Subtotal]}{4} \times 0.1 = \mathbf{[Nota]}$
+\end{itemize}
+
+\subsection*{4. Retroalimentación accionable}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Fortaleza:} [Fortaleza específica y accionable observada en la exposición.]
+    \item \textbf{Mejora:} [Mejora concreta y accionable para futuras exposiciones.]
+\end{itemize}

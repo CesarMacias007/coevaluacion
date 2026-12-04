@@ -1,0 +1,25 @@
+# Archivos auxiliares de compilación LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Nota: NO ignorar *.pdf porque la entrega requiere el PDF compilado en el repositorio.
+# Si deseas excluir solo archivos temporales del sistema:
+.DS_Store
+Thumbs.db
