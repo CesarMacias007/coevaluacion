@@ -20,6 +20,7 @@
 *.vrb
 
 # Nota: NO ignorar *.pdf porque la entrega requiere el PDF compilado en el repositorio.
-# Si deseas excluir solo archivos temporales del sistema:
+# Excluir el PDF de la guía de referencia local y archivos temporales del sistema:
+guia de como calificar.pdf
 .DS_Store
 Thumbs.db

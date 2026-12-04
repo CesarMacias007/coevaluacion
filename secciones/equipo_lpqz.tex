@@ -1,0 +1,51 @@
+% Grupo 1 observado: Equipo LPQZ (T1-T3: RPC, gRPC y RMI)
+
+\section{Equipo LPQZ -- T1--T3: RPC, gRPC y RMI}
+
+\subsection*{1. Identificación}
+\noindent\begin{tabularx}{\textwidth}{@{}l Y l Y@{}}
+    \toprule
+    \textbf{Evaluador:} & Macías Vásquez César Abrahan & \textbf{Equipo del evaluador:} & BCM (T4) \\
+    \textbf{Equipo evaluado:} & Equipo LPQZ (Jordan Loor, Steve Pozo, Leonel Zambrano, Luis Quintero) & \textbf{Tema:} & T1--T3: Netflix: RPC, gRPC y RMI \\
+    \textbf{Fecha:} & 2026-11-26 & \textbf{Horario:} & 18:53 a 42:08 (23 min 15 s) \\
+    \textbf{Hoja de campo:} & \multicolumn{3}{l}{\texttt{hojas\_campo/hoja\_lpqz.jpg} (pendiente adjuntar fotografía manuscrita)} \\
+    \bottomrule
+\end{tabularx}
+
+\vspace{0.4cm}
+
+\subsection*{2. Evaluación por dimensiones y evidencia observable}
+\renewcommand{\arraystretch}{1.35}
+\noindent\begin{tabularx}{\textwidth}{@{}p{4.0cm} c Y@{}}
+    \toprule
+    \textbf{Dimensión (Peso)} & \textbf{Nivel (0--4)} & \textbf{Evidencia observable (diapositiva, min, hechos)} \\
+    \midrule
+    \textbf{D1.} Cumplimiento de la guía (10) & 1 & Exponen casos de Netflix y láminas comparativas generales entre las diapositivas 1/14 y 14/14, pero omiten la demostración en vivo y la comparación estructurada completa requerida en las fichas T1, T2 y T3. \\
+    \midrule
+    \textbf{D2.} Fundamentación conceptual (20) & 2 & Explican conceptos de RPC y gRPC (archivos \texttt{.proto}, HTTP/2, \textit{deadlines}, \textit{stubs}, EVcache, CAP y PACELC), pero incorporan temas ajenos a las fichas (REST/GraphQL), presentan imprecisiones y no aclaran preguntas del docente sobre el sistema «SISTER» (diap. 3/14) ni el sustento de fallas de red (diap. 4/14). \\
+    \midrule
+    \textbf{D3.} Desarrollo técnico (15) & 1 & No ejecutan demostración en vivo en procesos distintos ni verifican un caso de fallo o límite en ejecución; la intervención cierra al minuto 42:08 con la observación de «cero práctica». \\
+    \midrule
+    \textbf{D4.} Análisis y recomendación (20) & 2 & Describen compromisos entre latencia, disponibilidad y consistencia en Netflix/EVcache y contrastan con la infraestructura de video de YouTube/VPU, aunque la recomendación final queda en términos generales sin criterios medibles aplicados. \\
+    \midrule
+    \textbf{D5.} Comunicación (25) & 1 & Se registra lectura directa de diapositivas (minutos 27:30--28:55), respuestas imprecisas ante las preguntas de verificación del docente (diaps. 3/14 y 4/14) y un cierre abrupto al minuto 42:08. \\
+    \midrule
+    \textbf{D6.} Fuentes (10) & 3 & Las diapositivas incluyen referencias visibles (Netflix Annual Report 2025, Netflix Technology Blog, Niswar et al., 2024, Ranganathan et al., 2021 y documentación oficial de gRPC), con irregularidades menores de formato y contexto. \\
+    \bottomrule
+\end{tabularx}
+
+\vspace{0.4cm}
+
+\subsection*{3. Cálculo de la nota sugerida}
+\[
+    \text{Nota sugerida} = \frac{10\cdot D_1 + 20\cdot D_2 + 15\cdot D_3 + 20\cdot D_4 + 25\cdot D_5 + 10\cdot D_6}{4} \times 0.1
+\]
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Cuenta:} $\dfrac{10(1) + 20(2) + 15(1) + 20(2) + 25(1) + 10(3)}{4} \times 0.1 = \dfrac{10 + 40 + 15 + 40 + 25 + 30}{4} \times 0.1 = \dfrac{160}{4} \times 0.1 = \mathbf{4{,}0}$
+\end{itemize}
+
+\subsection*{4. Retroalimentación accionable}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Fortaleza:} Mantuvieron un hilo visual ordenado con casos industriales documentados (EVcache, paginación con \textit{deadline} y comparación de infraestructura frente a YouTube) respaldados por citas visibles en las láminas.
+    \item \textbf{Mejora:} Preparar e incorporar una demostración en vivo entre procesos distintos que incluya al menos un caso de fallo o límite comprobado, evitar la lectura textual durante la exposición y respaldar con precisión técnica cada sistema o dato citado ante preguntas del docente.
+\end{itemize}

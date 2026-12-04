@@ -16,8 +16,8 @@
 % Encabezado y pie de página
 \pagestyle{fancy}
 \fancyhf{}
-\lhead{ISR-701 Aplicaciones Distribuidas -- SPA 2026-2027}
-\rhead{Coevaluación GA-EXP-02}
+\lhead{UTEQ · Aplicaciones Distribuidas (ISR-701) -- Paralelo B}
+\rhead{GA-EXP-02 · Coevaluación}
 \cfoot{\thepage}
 \setlength{\headheight}{14pt}
 
@@ -27,34 +27,39 @@
 \begin{document}
 
 %----------------------------------------------------------------------
-% PORTADA / ENCABEZADO DEL INFORME
+% PORTADA DEL INFORME
 %----------------------------------------------------------------------
 \hypersetup{pageanchor=false}
 \begin{titlepage}
     \centering
-    \vspace*{2cm}
-    {\Large\bfseries UNIVERSIDAD / INSTITUCIÓN\par}
-    \vspace{0.5cm}
-    {\large Asignatura: ISR-701 Aplicaciones Distribuidas\par}
-    {\large Periodo: SPA 2026-2027\par}
-    \vspace{2cm}
-    {\LARGE\bfseries Informe de Coevaluación de Exposiciones\par}
+    \vspace*{1.6cm}
+    {\Large\bfseries UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+    \vspace{0.3cm}
+    {\large Facultad de Ciencias de la Computación\par}
+    {\large Carrera de Software\par}
     \vspace{0.4cm}
-    {\large Guía-Rúbrica GA-EXP-02\par}
-    \vspace{2.5cm}
+    {\large Asignatura: Aplicaciones Distribuidas (ISR-701) -- Paralelo B\par}
+    {\large Segundo Periodo Académico Ordinario (SPA) 2026--2027\par}
+    \vspace{1.6cm}
+    {\LARGE\bfseries Informe de Coevaluación de Exposiciones\par}
+    \vspace{0.35cm}
+    {\large Guía-Rúbrica GA-EXP-02 - FORM\par}
+    \vspace{2.0cm}
 
     \begin{tabular}{@{}ll@{}}
         \toprule
-        \textbf{Estudiante evaluador:} & [Nombre completo del estudiante] \\
-        \textbf{Equipo propio (excluido):} & [T\# -- Nombre del equipo propio] \\
-        \textbf{Fecha de la sesión:} & [YYYY-MM-DD] \\
+        \textbf{Estudiante evaluador:} & Macías Vásquez César Abrahan \\
+        \textbf{Paralelo:} & B \\
+        \textbf{Equipo propio (excluido):} & BCM (T4 -- Sockets TCP y UDP, y WebSockets) \\
+        \textbf{Docente:} & Gleiston Cicerón Guerrero Ulloa, PhD \\
+        \textbf{Fecha del informe:} & 2026-12-03 \\
         \textbf{Repositorio público:} & \url{https://github.com/CesarMacias007/coevaluacion} \\
         \bottomrule
     \end{tabular}
 
     \vfill
-    {\normalsize Nota: Cada sección corresponde a un equipo observado durante la sesión, basada exclusivamente en la hoja de campo manuscrita adjunta en \texttt{hojas\_campo/}.\par}
-    \vspace{1cm}
+    {\normalsize Nota: De acuerdo con la regla de exclusión de GA-EXP-02, no se evalúa al equipo propio (BCM -- T4). Las hojas de campo manuscritas correspondientes se adjuntan en \texttt{hojas\_campo/}.\par}
+    \vspace{0.8cm}
 \end{titlepage}
 \hypersetup{pageanchor=true}
 
@@ -62,22 +67,15 @@
 \newpage
 
 %----------------------------------------------------------------------
-% SECCIONES POR EQUIPO OBSERVADO
-% INSTRUCCIÓN: Comenta con % el archivo correspondiente a TU PROPIO equipo
-% (cada estudiante evalúa individualmente a todos los equipos excepto el suyo).
+% SECCIONES POR EQUIPO OBSERVADO (excluyendo equipo propio BCM - T4)
 %----------------------------------------------------------------------
-\input{secciones/t1_rpc}
+\input{secciones/equipo_lpqz}
+% \newpage
+% \input{secciones/equipo_bmr}
+% \newpage
+% \input{secciones/equipo_lsz}
+
 \newpage
-\input{secciones/t2_grpc}
-\newpage
-\input{secciones/t3_rmi}
-\newpage
-\input{secciones/t4_sockets_ws}
-\newpage
-\input{secciones/t5_pubsub}
-\newpage
-\input{secciones/t6_soap_rest}
-\newpage
-\input{secciones/t7_paralela}
+\input{secciones/declaracion_ia}
 
 \end{document}
